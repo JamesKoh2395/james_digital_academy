@@ -1,5 +1,8 @@
-# James Digital Academy
+# Candidate
+Candidate Name: Koh Zhen Wei James
+Candidate NRIC: SXXXX007D
 
+# James Digital Academy
 Landing page project for UX Design and User Interface Theory.
 Pages: index.html, programmes.html, contact.html
 
